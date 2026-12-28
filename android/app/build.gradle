@@ -166,7 +166,3 @@ task copyDownloadableDepsToLibs(type: Copy) {
     into 'libs'
 }
 apply plugin: 'com.google.gms.google-services' // <--- this should be the last line
-
-tasks.named("preBuild") {
-    dependsOn(rootProject.tasks.named("startApi"))
-}
